@@ -98,6 +98,7 @@ namespace TeensyRom.Cli.Settings
             {
                 _logger.InternalError("An error ocurred writing settings to disk");
                 _logger.InternalError(ex.ToString());
+                return false;
             }
             _logger.Internal($"Exiting SaveSettings");
             return true;
